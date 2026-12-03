@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오버.gg · 줍줍딜 · 오늘의 줍줍 캘린더 | 바로가기</title>
+<meta name="description" content="게임 공략부터 자취 가성비 핫딜, 공모주·앱테크 일정까지. 매일 찾는 세 가지를 한 곳에서 바로 열어 보세요.">
+<meta name="naver-site-verification" content="naverf944e524149115fbe2fbf45d653f7f38">
+<meta name="theme-color" content="#0f172a">
+<link rel="canonical" href="https://wodnr2295-design.github.io/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="오버.gg · 줍줍딜 · 오늘의 줍줍 캘린더">
+<meta property="og:title" content="오버.gg · 줍줍딜 · 오늘의 줍줍 캘린더">
+<meta property="og:description" content="게임 공략부터 자취 가성비 핫딜, 공모주·앱테크 일정까지 한 곳에서.">
+<meta property="og:url" content="https://wodnr2295-design.github.io/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="오버.gg · 줍줍딜 · 오늘의 줍줍 캘린더">
+<meta name="twitter:description" content="게임 공략부터 자취 가성비 핫딜, 공모주·앱테크 일정까지 한 곳에서.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f172a'/%3E%3Cpath d='M18 40V24h6l8 9 8-9h6v16h-6V33l-8 9-8-9v7z' fill='%2360a5fa'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#0f172a;
+    --ink-soft:#475569;
+    --ink-mute:#64748b;
+    --line:#e2e8f0;
+    --bg:#f6f8fc;
+    --card:#ffffff;
+    --blue:#2563eb;
+    --orange:#ea580c;
+    --green:#0f9d6e;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(900px 420px at 12% -8%, #e8efff 0%, rgba(232,239,255,0) 62%),
+      radial-gradient(760px 380px at 92% 0%, #eafaf3 0%, rgba(234,250,243,0) 60%),
+      var(--bg);
+    background-repeat:no-repeat;
+    line-height:1.65;
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{
+    width:100%;
+    max-width:960px;
+    margin:0 auto;
+    padding:56px 20px 48px;
+  }
+
+  header .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:.02em;
+    color:var(--ink-soft);
+    background:#ffffffcc;
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:6px 14px;
+    backdrop-filter:blur(6px);
+  }
+  header .eyebrow .dot{
+    width:7px;height:7px;border-radius:50%;
+    background:var(--green);
+    box-shadow:0 0 0 3px #0f9d6e22;
+  }
+  h1{
+    margin:20px 0 12px;
+    font-size:38px;
+    line-height:1.28;
+    letter-spacing:-.03em;
+    font-weight:800;
+  }
+  h1 .accent{
+    background:linear-gradient(100deg,var(--blue) 0%,#7c3aed 48%,var(--green) 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+  .lede{
+    margin:0;
+    max-width:600px;
+    font-size:16px;
+    color:var(--ink-soft);
+  }
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:18px;
+    margin:40px 0 0;
+  }
+  .card{
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:24px 22px 20px;
+    box-shadow:0 1px 2px rgba(15,23,42,.04);
+    transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    min-width:0;
+    overflow:hidden;
+  }
+  .card::before{
+    content:"";
+    position:absolute;
+    inset:0 0 auto 0;
+    height:4px;
+    background:var(--bar,var(--blue));
+  }
+  .card:hover,
+  .card:focus-visible{
+    transform:translateY(-4px);
+    box-shadow:0 16px 34px rgba(15,23,42,.10);
+    border-color:#cbd5e1;
+    outline:none;
+  }
+  .card:focus-visible{
+    box-shadow:0 0 0 3px #2563eb33,0 16px 34px rgba(15,23,42,.10);
+  }
+  .icon{
+    width:44px;height:44px;
+    border-radius:12px;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--soft,#eff6ff);
+    color:var(--bar,var(--blue));
+    margin-bottom:16px;
+  }
+  .icon svg{width:22px;height:22px;display:block}
+  .tag{
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.02em;
+    color:var(--bar,var(--blue));
+    background:var(--soft,#eff6ff);
+    border-radius:6px;
+    padding:2px 8px;
+    align-self:flex-start;
+    margin-bottom:8px;
+  }
+  .card h2{
+    margin:0 0 6px;
+    font-size:20px;
+    letter-spacing:-.02em;
+    font-weight:800;
+  }
+  .card .desc{
+    margin:0;
+    font-size:14px;
+    color:var(--ink-soft);
+    flex:1 1 auto;
+  }
+  .card .go{
+    margin-top:18px;
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-size:14px;
+    font-weight:700;
+    color:var(--bar,var(--blue));
+  }
+  .card .go svg{width:15px;height:15px;transition:transform .22s ease}
+  .card:hover .go svg{transform:translateX(3px)}
+
+  .card.blue{--bar:var(--blue);--soft:#eff6ff}
+  .card.orange{--bar:var(--orange);--soft:#fff4ec}
+  .card.green{--bar:var(--green);--soft:#ecfaf4}
+
+  .note{
+    margin:34px 0 0;
+    padding:18px 20px;
+    border:1px dashed #cbd5e1;
+    border-radius:14px;
+    background:#ffffff99;
+    font-size:13.5px;
+    color:var(--ink-mute);
+  }
+  .note strong{color:var(--ink-soft);font-weight:700}
+
+  footer{
+    margin-top:36px;
+    padding-top:22px;
+    border-top:1px solid var(--line);
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px 18px;
+    align-items:center;
+    justify-content:space-between;
+    font-size:13px;
+    color:var(--ink-mute);
+  }
+  footer a{color:var(--ink-soft);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+  footer a:hover{color:var(--blue)}
+
+  @media (max-width:760px){
+    .wrap{padding:40px 18px 36px}
+    h1{font-size:30px;margin-top:16px}
+    .lede{font-size:15px}
+    .grid{grid-template-columns:1fr;gap:14px;margin-top:30px}
+    .card{padding:20px 18px 18px;border-radius:16px}
+    .icon{width:40px;height:40px;margin-bottom:12px}
+    .card h2{font-size:18px}
+  }
+  @media (max-width:380px){
+    .wrap{padding:32px 16px 30px}
+    h1{font-size:26px}
+    header .eyebrow{font-size:12px;padding:5px 12px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .card,.card .go svg{transition:none}
+    .card:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="eyebrow"><span class="dot" aria-hidden="true"></span>매일 업데이트되는 세 가지</span>
+    <h1>필요할 때 바로 여는<br><span class="accent">세 개의 페이지</span></h1>
+    <p class="lede">게임 공략부터 자취 가성비 핫딜, 공모주·앱테크 일정까지. 지금 보고 싶은 페이지를 골라 주세요.</p>
+  </header>
+
+  <main class="grid">
+
+    <a class="card blue" href="/Over-gg/">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7 8h10a4 4 0 0 1 3.9 3.1l1 4.6A2.4 2.4 0 0 1 19.5 19l-2.2-1.4h-10.6L4.5 19a2.4 2.4 0 0 1-2.4-3.3l1-4.6A4 4 0 0 1 7 8Z"/>
+          <path d="M8 12v3M6.5 13.5h3"/>
+          <circle cx="16" cy="12.6" r="1"/><circle cx="17.8" cy="14.4" r="1"/>
+        </svg>
+      </span>
+      <span class="tag">게임 정보</span>
+      <h2>오버.gg</h2>
+      <p class="desc">템빨: 오버기어드의 공지와 패치 노트, 장비 강화 확률과 시뮬레이터를 한곳에 정리했습니다.</p>
+      <span class="go">바로가기
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 6l6 6-6 6"/></svg>
+      </span>
+    </a>
+
+    <a class="card orange" href="/jupjup-deal/">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4.5 8.5h15l-1.4 10.2a2 2 0 0 1-2 1.8H7.9a2 2 0 0 1-2-1.8L4.5 8.5Z"/>
+          <path d="M8.8 8.5V7a3.2 3.2 0 0 1 6.4 0v1.5"/>
+        </svg>
+      </span>
+      <span class="tag">핫딜 큐레이션</span>
+      <h2>줍줍딜</h2>
+      <p class="desc">자취에 꼭 필요한 생활 아이템 15종을 가격과 품절 여부까지 확인해 매일 새로 정리합니다.</p>
+      <span class="go">바로가기
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 6l6 6-6 6"/></svg>
+      </span>
+    </a>
+
+    <a class="card green" href="/ipo-apptech-calendar/">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/>
+          <path d="M3.5 9.5h17M8 3.5v3M16 3.5v3"/>
+          <path d="M8 13h2.2M13.8 13H16M8 16.6h2.2M13.8 16.6H16"/>
+        </svg>
+      </span>
+      <span class="tag">일정 캘린더</span>
+      <h2>오늘의 줍줍 캘린더</h2>
+      <p class="desc">공모주 청약·상장 일정과 앱테크 이벤트 마감일을 하루 단위로 모아 놓았습니다.</p>
+      <span class="go">바로가기
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 6l6 6-6 6"/></svg>
+      </span>
+    </a>
+
+  </main>
+
+  <p class="note"><strong>안내</strong> 세 사이트는 각각 2시간마다 새로운 소식을 반영합니다. 오버.gg는 게임사와 무관한 비공식 팬 정보 사이트이며, 강화 확률은 공식 자료를 기준으로 정리했습니다.</p>
+
+  <footer>
+    <span>문의 · <a href="mailto:dkahdekd@naver.com">dkahdekd@naver.com</a></span>
+    <span>© 2026 오버.gg · 줍줍딜 · 오늘의 줍줍 캘린더</span>
+  </footer>
+
+</div>
+</body>
+</html>
